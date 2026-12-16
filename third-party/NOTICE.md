@@ -1,0 +1,1 @@
+Bundled components: Tesseract.js 6.0.1, Tesseract.js-core (see package-lock.json), English and Russian Tesseract traineddata (tessdata_best integerized distributions, Apache-2.0), PDF.js 4.10.38, zxing-wasm 3.1.9. PDF CMaps and fonts are distributed with PDF.js. See included licenses and notices, and the original project repositories for source and attribution.
